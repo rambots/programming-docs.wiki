@@ -11,6 +11,7 @@
 7. Healthy competition between the autonomous team and the mechanical team
 8. Talk about internships/future opportunities
 9. Talk about HackClub (https://hackclub.com/)
+10. Interest in hackathons
 
 ## Todo items
 
