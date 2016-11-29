@@ -2,6 +2,7 @@
 
 ## Housekeeping
 
+0. Get names of students in attendance
 1. Split team based on levels of java proficiency( R2D2 and C-3PO )
 2. How many people have Git repos and who all are comfortable with using the EGit plugin ( including R2D2 )
 3. Access to Wordpress site, instagram account
@@ -12,7 +13,6 @@
 8. Talk about internships/future opportunities
 9. Talk about HackClub (https://hackclub.com/)
 10. Interest in hackathons
-11. Get names of students in attendance
 
 ## Todo items
 
