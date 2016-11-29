@@ -48,11 +48,12 @@ _Goal : Learn Java through the week_
 
 # Work for Saturday ( 12/3 )
 
-**Reference Link : ** https://wpilib.screenstepslive.com/s/4485/m/13809/c/57246
+**Reference Link :** 
+https://wpilib.screenstepslive.com/s/4485/m/13809/c/57246
 
 ## Programming assignments
 
-**For R2D2 **
+**For R2D2**
 
 1. Set up the roborio firmware ( Section C ) [https://github.com/admin4571/programming-docs/blob/master/software-setup.md]
 2. Deploy benchtop test program to set up roborio firmware : https://wpilib.screenstepslive.com/s/4485/m/13809/l/242586-building-and-downloading-a-robot-project-to-the-roborio
