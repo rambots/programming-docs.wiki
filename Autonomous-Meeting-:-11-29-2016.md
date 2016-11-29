@@ -42,7 +42,7 @@ http://www.learnjavaonline.org/
 _Goal : Deploy code to control board by Saturday_
 
 1. Finish the tutorial on Command based programming : http://wpilib.screenstepslive.com/s/4485/m/13809/c/88893
-2. Create and commit the Benchtop Test Program to git [https://wpilib.screenstepslive.com/s/4485/m/13809/l/145307?data-resolve-url=true&data-manual-id=13809 by Friday
+2. Create and commit the Benchtop Test Program to git [https://wpilib.screenstepslive.com/s/4485/m/13809/l/145307?data-resolve-url=true&data-manual-id=13809 by Friday . Send me the Git repo locations, once committed, for review.
 
 **For C3P0**
 
