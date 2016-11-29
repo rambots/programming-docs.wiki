@@ -22,11 +22,11 @@
 
 # Work for this week ( 11/29 - 12/2 )
 
-## Learning assignments
+## Reading assignments
 
 **For R2D2**
 
-1. Understand what are commands, subsystems etc mean
+1. Understand what are commands, subsystems etc mean ( http://wpilib.screenstepslive.com/s/4485/m/13809/c/88893 )
 2. By Saturday everyone should have read " Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf " and come up with a list of 2 good questions they should ask on Remind.
 
 **For C3P0**
