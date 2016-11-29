@@ -2,7 +2,7 @@
 
 ## Housekeeping
 
-1. Split team based on levels ( R2D2 and C-3PO ) [  Find out how many java proficiency ]
+1. Split team based on levels of java proficiency( R2D2 and C-3PO )
 2. How many people have Git repos and who all are comfortable with using the EGit plugin ( including R2D2 )
 3. Access to Wordpress site, instagram account
 4. Ask how many people have completed other courses
@@ -16,7 +16,7 @@
 
 1. Make sure the computers are set up correctly
 2. Install WPILib plugin in all the eclipse installations
-3. Explain 'Command based programming' to R2D2
+3. Explain 'Command based programming' to R2D2 ( http://wpilib.screenstepslive.com/s/4485/m/13809/l/599732-what-is-command-based-programming )
 4. Start Codeacademy with C3P0 ( https://www.codecademy.com/learn/learn-java )
 5. Review task list for this week
 
