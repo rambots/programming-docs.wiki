@@ -12,6 +12,7 @@
 8. Talk about internships/future opportunities
 9. Talk about HackClub (https://hackclub.com/)
 10. Interest in hackathons
+11. Get names of students in attendance
 
 ## Todo items
 
