@@ -25,7 +25,8 @@
 ## Learning assignments
 
 **For R2D2 **
-1. Understand what are commands, subsystems,
+
+1. Understand what are commands, subsystems etc mean
 2. By Saturday everyone should have read " Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf " and come up with a list of 2 good questions they should ask on Remind.
 
 **For C3P0**
