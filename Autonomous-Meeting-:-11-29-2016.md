@@ -41,7 +41,9 @@
 5. Set up project for Basketball robot with a common repo and everyone checks it out to add subsystems etc. ONLY 1 version of the project will exist in github.com/frc4571. Everyone will clone this repo.
 6. Discuss what subsystems etc will be needed for the basketball robot and start creating skeletal classes.
 
-# Work for next week ( 12/6 - 12/12 ) *This will be reviewed in next Tuesday's meeting as well*
+# Work for next week ( 12/6 - 12/12 ) 
+
+*This will be reviewed in next Tuesday's meeting as well*
 
 ## Reading assignments
 
