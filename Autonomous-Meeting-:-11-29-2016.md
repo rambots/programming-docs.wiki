@@ -29,7 +29,6 @@
 **For R2D2**
 
 1. Understand what are commands, subsystems etc mean ( http://wpilib.screenstepslive.com/s/4485/m/13809/c/88893 )
-2. By Saturday everyone should have read " Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf " and come up with a list of 2 good questions they should ask on Remind.
 
 **For C3P0**
 
@@ -79,6 +78,7 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/c/57246
 
 1. Vision tracking camera : http://charmedlabs.com/default/pixy-cmucam5/
 2. Vision tracking basics : https://www.youtube.com/watch?v=2EboyI9zAUM&feature=youtu.be
+3. By Saturday everyone should have read " Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf " and come up with a list of 2 good questions they should ask on Remind.
 
 ## Programming assignments
 
