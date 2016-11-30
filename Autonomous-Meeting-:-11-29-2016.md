@@ -28,7 +28,7 @@
 
 **For R2D2**
 
-1. Understand what are commands, subsystems etc mean ( http://wpilib.screenstepslive.com/s/4485/m/13809/c/88893 )
+Understand what are commands, subsystems etc mean ( http://wpilib.screenstepslive.com/s/4485/m/13809/c/88893 )
 
 **For C3P0**
 
