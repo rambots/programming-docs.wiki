@@ -8,22 +8,36 @@
 5. Point to hackathon resources
 6. Internship opportunities
 7. Get old code from Arlenis
+8. Register for StuyPulse
+9. Get list of Github accounts of all Autonomous team members
+10. Discuss pivot from BasketballRobot to CrateRobot
 
 ## B. Technical Items
-1. Set up RoboRio networking[Inyong/C3P0]
+1. Set up RoboRio networking [Inyong/C3P0/Conor]
 2. Deploy one benchtop test program [Inyong]
-3. Explain commands/subsystems and the way they interact and how to modularize them[Arjun/R2D2]
-4. Go over functionality available in WPILib[Arjun/R2D2]
-5. Everyone checks out the Basketball robot[R2D2]
-6. Discuss with the Mechanical team what components are we going to have on the robot [Arjun/Inyong/R2D2]
-7. Start a discussion on design of the basketball robot[Inyong/Arjun/R2D2/C3P0]
-8. Continue with CodeAcademy [C3P0]
+3. Explain commands/subsystems and the way they interact and how to modularize them [Arjun/R2D2]
+4. Go briefly over functionality available in WPILib [Arjun/R2D2]
+5. Start a discussion on design of the CrateRobot and decide what features of each subsystem need to be implemented for the course of the week[Inyong/Arjun/R2D2/C3P0]
+6. Continue with CodeAcademy [C3P0]
+7. Create a new git issue and feature branch per new subsystem[Arjun]
+8. Assign who does what work on the CrateRobot through the week ( 3 feature branches ) [Arjun/Inyong]
+9. Each person checks out the CrateRobot feature branch they will be working on [R2D2]
 
 # II. This week ( 12/7 - 12/12 )
 
 ## A. Learning assignments
+1. Read through WPILib and see what methods etc you can use ( http://wpilib.screenstepslive.com/s/4485/m/13809/l/599696-what-is-wpilib ) ( http://first.wpi.edu/FRC/roborio/release/docs/java/ )
 
-## B. Coding assignments
+## B. Coding assignments [https://github.com/frc4571/CrateRobot]
+Goal : Have clean, compiled code for 3 subsytems of the robot in place that we will deploy on Tuesday to see work.
+
+1. Assignment of work 
+    * Sharom, Mohammed, Nathaniel - R2D2_1 - 
+    * Mahim, Jia, Leslie          - R2D2_2 - 
+    * Arlenis, Carlo              - R2D2_3 - 
+    * Ben, Mar, Loren             - C3P0_1 - 
+2. Each subteam creates 1 feature branch that they are responsible for and each person in the subteam works on the same version of the feature branch. Everyone should understand how to collaborate and divide work and then merge the code into the same feature branch.
+3. By Monday, each subteam should create a pull request for their code to be merged into master so that we(Inyong/Arjun) can do code reviews before we get there on Tuesday.
 
 ## C. Housekeeping
 1. Get the SmartBoard up and running in the Computer Lab
@@ -33,5 +47,5 @@
 # III. Next week 
 
 ## A. Learning assignments
-
-## B. Coding assignments
+1. Read how to program Omniwheels
+2. Start looking into vision tracking
