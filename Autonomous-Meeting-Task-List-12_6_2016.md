@@ -11,6 +11,7 @@
 8. Register for StuyPulse
 9. Get list of Github accounts of all Autonomous team members
 10. Discuss pivot from BasketballRobot to CrateRobot
+11. Assign people for housekeeping duties for the week
 
 ## B. Technical Items
 1. Set up RoboRio networking [Inyong/C3P0/Conor]
