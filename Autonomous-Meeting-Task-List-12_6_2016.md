@@ -50,3 +50,7 @@ Goal : Have clean, compiled code for 3 subsytems of the robot in place that we w
 ## A. Learning assignments
 1. Read how to program Omniwheels
 2. Start looking into vision tracking
+3. Vision tracking camera : http://charmedlabs.com/default/pixy-cmucam5/
+4. Vision tracking basics : https://www.youtube.com/watch?v=2EboyI9zAUM&feature=youtu.be
+5. By Saturday everyone should have read " Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf " and come up with a list of 2 good questions they should ask on Remind.
+6. Using RobotBuilder and SmartDashboard
