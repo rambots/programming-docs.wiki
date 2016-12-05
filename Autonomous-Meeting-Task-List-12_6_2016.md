@@ -25,10 +25,15 @@
 
 # II. This week ( 12/7 - 12/12 )
 
-## A. Learning assignments
+## A. Housekeeping
+1. Get the SmartBoard up and running in the Computer Lab
+2. Get the AutoShutdown disabled in the computer lab or install the Mouse Jiggler ( https://mousejiggler.codeplex.com/ )
+3. Set up the new computers with the new LAN/subnet/full-admin-access/FIRST software
+
+## B. Learning assignments
 1. Read through WPILib and see what methods etc you can use ( http://wpilib.screenstepslive.com/s/4485/m/13809/l/599696-what-is-wpilib ) ( http://first.wpi.edu/FRC/roborio/release/docs/java/ )
 
-## B. Coding assignments [https://github.com/frc4571/CrateRobot]
+## C. Coding assignments [https://github.com/frc4571/CrateRobot]
 Goal : Have clean, compiled code for 3 subsytems of the robot in place that we will deploy on Tuesday to see work.
 
 1. Assignment of work 
@@ -38,11 +43,6 @@ Goal : Have clean, compiled code for 3 subsytems of the robot in place that we w
     * Ben, Mar, Loren             - C3P0_1 - 
 2. Each subteam creates 1 feature branch that they are responsible for and each person in the subteam works on the same version of the feature branch. Everyone should understand how to collaborate and divide work and then merge the code into the same feature branch.
 3. By Monday, each subteam should create a pull request for their code to be merged into master so that we(Inyong/Arjun) can do code reviews before we get there on Tuesday.
-
-## C. Housekeeping
-1. Get the SmartBoard up and running in the Computer Lab
-2. Get the AutoShutdown disabled in the computer lab or install the Mouse Jiggler ( https://mousejiggler.codeplex.com/ )
-3. Set up the new computers with the new LAN/subnet/full-admin-access/FIRST software
 
 # III. Next week 
 
