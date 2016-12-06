@@ -17,7 +17,7 @@
 1. Set up RoboRio networking [Inyong/C3P0/Conor]
 2. Deploy one benchtop test program [Inyong]
 3. Explain commands/subsystems and the way they interact and how to modularize them [Arjun/R2D2]
-4. Go briefly over functionality available in WPILib [Arjun/R2D2]
+4. Go briefly over functionality available in WPILib through https://github.com/FRC1360/Stronghold2016/tree/master [Arjun/R2D2]
 5. Start a discussion on design of the CrateRobot and decide what features of each subsystem need to be implemented for the course of the week[Inyong/Arjun/R2D2/C3P0]
 6. Continue with CodeAcademy [C3P0]
 7. Create a new git issue and feature branch per new subsystem[Arjun]
