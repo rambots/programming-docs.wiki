@@ -33,6 +33,8 @@
 
 ## B. Learning assignments
 1. Read through WPILib and see what methods etc you can use ( http://wpilib.screenstepslive.com/s/4485/m/13809/l/599696-what-is-wpilib ) ( http://first.wpi.edu/FRC/roborio/release/docs/java/ )
+2. https://github.com/Team254/FRC-2015
+3. https://github.com/FRCTeam225/Robot2015
 
 ## C. Coding assignments [https://github.com/frc4571/CrateRobot]
 Goal : Have clean, compiled code for 3 subsytems of the robot in place that we will deploy on Tuesday to see work.
