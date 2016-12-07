@@ -3,7 +3,7 @@
 ## A. Housekeeping 
 1. Get names of students in attendance
 2. Get status update
-3. Leader of the week : Leslie 
+3. Assign people for housekeeping duties for the week
 4. Remind about weekly checkins on Thursday or Friday
 5. Point to hackathon resources ( https://github.com/admin4571/programming-docs/blob/master/career-goals/hackathons/hackathons-2016-2017.md ) 
 6. Internship opportunities ( https://github.com/admin4571/programming-docs/blob/master/career-goals/internships/internships-2016-2017.md )
@@ -11,7 +11,6 @@
 8. Register for StuyPulse
 9. Get list of Github accounts of all Autonomous team members
 10. Discuss pivot from BasketballRobot to CrateRobot
-11. Assign people for housekeeping duties for the week
 
 ## B. Technical Items
 1. Set up RoboRio networking [Inyong/C3P0/Conor]
