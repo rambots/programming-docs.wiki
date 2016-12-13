@@ -71,8 +71,8 @@ ____________________________________________
 7. Get familiar with the Roborio and Gradle build system [Arlenis]
 
 ## C. Coding assignments [https://github.com/frc4571/CrateRobot]
-Goal : Have clean, compiled code for 3 subsytems of the robot in place that we will deploy the next Tuesday to see work.
-       Write autonomous code. Clean up teleop code. 
+Goal : Have clean, compiled code for 3 subsytems of the robot in place that we will deploy the next Tuesday to see work. Write autonomous code. Clean up teleop code. 
+
 1. Assignment of work 
     * Sharom, Mahim     - R2D2_1 - Elevator
     * Jia, Leslie       - R2D2_2 - Arms
