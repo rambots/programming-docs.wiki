@@ -39,15 +39,20 @@ ____________________________________________
 
 ____________________________________________
 
-5. Start looking into Autonomous functionality [R2D2]
-7. Continue with CodeAcademy [C3P0]
-8. Writing tests for all code [R2D2]
+5. Everybody writes 
+    * One simple class to add 2 numbers and print out the result. Pass in arguments from the main method
+    * Add a method to add the same 2 numbers 50 times in a loop and return the sum
+    * Add a method to show difference between constants and variables in this number addition. To add a twist, import the constant from another class. Also add a function that returns a number to the other class so that you can show the difference between instantiating a class v/s using a static final constant
+6. Decide what features of each subsystem need to be implemented for the course of the week [Inyong/Arjun/R2D2/C3P0]
+7. Start looking into Autonomous functionality [R2D2]
+8. Continue with CodeAcademy [C3P0]
+9. Writing tests for all code [R2D2]
 
 ____________________________________________
-9. Demo the Roborio [Inyong]
-10. Someone checks out the master code [Student]
-11. Show how to build the master code [Arjun] { Needs the Gradle plugin- Buildship Gradle }
-12. Deploy one benchtop test program [Inyong]
+10. Demo the Roborio [Inyong]
+11. Someone checks out the master code [Student]
+12. Show how to build the master code [Arjun] { Needs the Gradle plugin- Buildship Gradle }
+13. Deploy one benchtop test program [Inyong]
 
 # II. This week ( 12/14 - 12/20 )
 
