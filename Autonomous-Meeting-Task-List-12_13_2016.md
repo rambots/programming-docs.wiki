@@ -11,18 +11,22 @@
 8. Get status update of weekly progress and highlight issues faced
 9. How should you communicate issues you have ( Remind + Error stack + code snippet )
 10. Keep checking in your code!!! Do not use pastebin etc.
+
 ____________________________________________
 11.  Discuss build season 
 12. 2017 software update
+
 ____________________________________________
 13. Explain CI/CD to the team ( Gradle - https://gradle.org/eclipse/, Travis, Docker ) {Optional}
 14. Using Git to clone feature branch, add to staging, commit, pull request workflow understanding
 15. Writing robust tests
+
 ____________________________________________
 16. Internship update
 17. Incremental v/s All-at-once approach [Not either or, just a preference]
 18. Communication on Remind. ---CORE CRITICAL---
 19. Mohammed, Mahim, Arlenis are being active with their feedback. Props!
+
 ____________________________________________
 20. Talk about goals for next week ( Learning assignments + coding assignments )
 21. Get old code from Arlenis 
