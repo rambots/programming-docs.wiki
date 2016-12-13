@@ -78,5 +78,7 @@ Goal : Have clean, compiled code for 3 subsytems of the robot in place that we w
     * Jia, Leslie       - R2D2_2 - Arms
     * Arlenis, Mohammed - R2D2_3 - Drive
     * Ben, Marsala, Loren, Carlo,Nathaniel, Nourin - C3P0_1
+
 2. Continue working on the same feature branches for this week
+
 3. By Monday, each subteam should create a pull request for their code to be merged into master so that we(Inyong/Arjun) can do code reviews before we get there on Tuesday.
