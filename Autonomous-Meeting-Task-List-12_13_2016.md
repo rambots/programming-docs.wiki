@@ -15,7 +15,9 @@
 ***
 11.  Discuss build season 
 12. 2017 software update
+
 ***
+
 13. Explain CI/CD to the team ( Gradle - https://gradle.org/eclipse/, Travis, Docker ) {Optional}
 14. Using Git to clone feature branch, add to staging, commit, pull request workflow understanding
 15. Writing robust tests
