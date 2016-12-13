@@ -32,17 +32,20 @@ ____________________________________________
 21. Get old code from Arlenis 
 
 ## B. Technical Items
----------------------
+
 1. Go over issues people faced during the week
 2. Deal with git issues [ Arjun ] ( http://rogerdudler.github.io/git-guide/ ) 
 3. Explain how hardware and software interact [Arjun/Arlenis]
 4. Code review for all subsystems[Arjun/Inyong]
----------------------
+
+____________________________________________
+
 5. Start looking into Autonomous functionality [R2D2]
 6. Decide what features of each subsystem need to be implemented for the course of the week[Inyong/Arjun/R2D2/C3P0]
 7. Continue with CodeAcademy [C3P0]
 8. Writing tests for all code [R2D2]
----------------------
+
+____________________________________________
 9. Demo the Roborio [Inyong]
 10. Someone checks out the master code [Student]
 11. Show how to build the master code [Arjun] { This will need the Gradle plugin- Buildship Gradle }
