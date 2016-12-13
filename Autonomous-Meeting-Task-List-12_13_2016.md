@@ -6,7 +6,7 @@
 3. Enquire status of smartboard, computer setups, auto shutdown
 4. Ask about StuySplash
 5. Who wrote any code this past week?
-6. Shuffle R2D2[ Mahim, Jia, Leslie, Arlenis, Mohammed, Sharom], C3P0 [ Ben, Marsala, Loren, Carlo,Nathaniel, Nourin ]. This removes people from subsystems assigned last week.
+6. Shuffle R2D2[ Mahim, Jia, Leslie, Arlenis, Mohammed, Sharom], C3P0 [ Ben, Marsala, Loren, Carlo,Nathaniel, Nourin ] This removes people from subsystems assigned last week.
 7. Who read the code from other teams?
 8. Get status update of weekly progress and highlight issues faced
 9. How should you communicate issues you have ( Remind + Error stack + code snippet )
@@ -32,9 +32,10 @@ ____________________________________________
 
 ## B. Technical Items
 
+0. KEEP IT SIMPLE!!!
 1. Go over issues people faced during the week
 2. Deal with git issues [Arjun] { http://rogerdudler.github.io/git-guide/ }
-3. Explain how hardware and software interact [Arjun,Arlenis]
+3. Explain how hardware and software interact [Arjun,Arlenis,Conor]
 4. Code review for all subsystems[Arjun/Inyong]
 
 ____________________________________________
