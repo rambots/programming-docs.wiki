@@ -1,9 +1,7 @@
 # I. Today ( 12/13/2016 )
 
 ## A. Housekeeping 
-
-***
-
+____________________________________________
 1. Get names of students in attendance
 2. Get list of Github accounts of all Autonomous team members
 3. Enquire status of smartboard, computer setups, auto shutdown
@@ -14,9 +12,7 @@
 8. Get status update of weekly progress and highlight issues faced
 9. How should you communicate issues you have ( Remind + Error stack + code snippet )
 10. Keep checking in your code!!! Do not use pastebin etc.
-
-***
-
+____________________________________________
 11.  Discuss build season 
 12. 2017 software update
 
