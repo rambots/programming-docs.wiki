@@ -10,9 +10,9 @@
 7. Who read the code from other teams?
 8. Get status update of weekly progress and highlight issues faced
 9. How should you communicate issues you have ( Remind + Error stack + code snippet )
-10. Communication on Remind. ---CORE CRITICAL---
+10. Communication on Remind or my email if you cant send via remind ---CORE CRITICAL---
 11. Mohammed, Mahim, Arlenis are being active with their feedback. Props!
-12. Keep checking in your code!!! Do not use pastebin etc.
+12. Keep checking in your code!!! Do not use pastebin etc. Github, Github, Github.
 
 ____________________________________________
 13.  Discuss build season 
@@ -69,7 +69,9 @@ ____________________________________________
     - https://github.com/FRC1360/Stronghold2016/tree/master/src/main/java/org/usfirst/frc/team1360/robot
 2. Start looking into vision tracking [Mohammed]
 3. Vision tracking camera : http://charmedlabs.com/default/pixy-cmucam5/ [Mohammed]
-4. Vision tracking basics : https://www.youtube.com/watch?v=2EboyI9zAUM&feature=youtu.be [Mohammed]
+4. Vision tracking basics : 
+    * https://www.youtube.com/watch?v=2EboyI9zAUM&feature=youtu.be [Mohammed]
+    * https://wpilib.screenstepslive.com/s/4485/m/24194 [Mohammed]
 5. Using PID controllers : http://www.simbotics.org/files/pdf/programming-pid.pdf   [Mahim,Leslie]
 6. Using RobotBuilder and SmartDashboard [Nathaniel, Carlo] {https://wpilib.screenstepslive.com/s/4485/m/26401}
 7. Get familiar with the Roborio and Gradle build system [Arlenis,Sharom,Jia]
@@ -82,7 +84,7 @@ Goal : Have clean, compiled code for 3 subsytems of the robot in place that we w
     * Sharom, Mahim     - R2D2_1 - Elevator
     * Jia, Leslie       - R2D2_2 - Arms
     * Arlenis, Mohammed - R2D2_3 - Drive
-    * Ben, Marsala, Loren, Carlo,Nathaniel, Nourin - C3P0_1
+    * Ben, Marsala, Loren, Carlo,Nathaniel, Nourin - C3P0_1 { https://www.udacity.com/course/java-programming-basics--ud282 }
 
 2. Continue working on the same feature branches for this week
 
