@@ -1,7 +1,7 @@
 # I. Today ( 12/13/2016 )
 
 ## A. Housekeeping 
-----------------
+***
 1. Get names of students in attendance
 2. Get list of Github accounts of all Autonomous team members
 3. Enquire status of smartboard, computer setups, auto shutdown
