@@ -1,7 +1,6 @@
 # I. Today ( 12/13/2016 )
 
 ## A. Housekeeping 
-____________________________________________
 1. Get names of students in attendance
 2. Get list of Github accounts of all Autonomous team members
 3. Enquire status of smartboard, computer setups, auto shutdown
@@ -15,22 +14,16 @@ ____________________________________________
 ____________________________________________
 11.  Discuss build season 
 12. 2017 software update
-
-***
-
+____________________________________________
 13. Explain CI/CD to the team ( Gradle - https://gradle.org/eclipse/, Travis, Docker ) {Optional}
 14. Using Git to clone feature branch, add to staging, commit, pull request workflow understanding
 15. Writing robust tests
-
-***
-
+____________________________________________
 16. Internship update
 17. Incremental v/s All-at-once approach [Not either or, just a preference]
 18. Communication on Remind. ---CORE CRITICAL---
 19. Mohammed, Mahim, Arlenis are being active with their feedback. Props!
-
-***
-
+____________________________________________
 20. Talk about goals for next week ( Learning assignments + coding assignments )
 21. Get old code from Arlenis 
 
