@@ -34,7 +34,7 @@ ____________________________________________
 ## B. Technical Items
 
 1. Go over issues people faced during the week
-2. Deal with git issues [ Arjun ] ( http://rogerdudler.github.io/git-guide/ ) 
+2. Deal with git issues [Arjun] { http://rogerdudler.github.io/git-guide/ }
 3. Explain how hardware and software interact [Arjun/Arlenis]
 4. Code review for all subsystems[Arjun/Inyong]
 
