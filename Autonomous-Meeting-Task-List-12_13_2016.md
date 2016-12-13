@@ -12,7 +12,7 @@
 8. Get status update of weekly progress and highlight issues faced
 9. How should you communicate issues you have ( Remind + Error stack + code snippet )
 10. Keep checking in your code!!! Do not use pastebin etc.
-
+----------------
 11.  Discuss build season 
 12. 2017 software update
 
