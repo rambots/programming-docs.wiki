@@ -5,7 +5,7 @@
 2. Get list of Github accounts of all Autonomous team members
 3. Enquire status of smartboard, computer setups, auto shutdown
 4. Ask about StuySplash
-5. Who wrote any code this past week?
+5. Who wrote any code this past week? I see zero checkins, one pull requests ( point out why it is wrong )
 6. Shuffle R2D2[ Mahim, Jia, Leslie, Arlenis, Mohammed, Sharom], C3P0 [ Ben, Marsala, Loren, Carlo,Nathaniel, Nourin ] This removes people from subsystems assigned last week.
 7. Who read the code from other teams?
 8. Get status update of weekly progress and highlight issues faced
