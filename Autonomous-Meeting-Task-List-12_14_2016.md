@@ -27,18 +27,18 @@
 
 # Areas of improvement
 
-a. Everyone knows how to read code but not write code
-b. Code academy helped but its not had memory retention
-c. Cannot focus on people who arent putting in the effort
-d. codeacademy, 101, 201, 301 are mandatory if you are a new person
-e. Everyone needs to help each other out
-f. Maybe you are not communicating because you arent understanding
-g. Error communication must include
+1. Everyone knows how to read code but not write code
+2. Code academy helped but its not had memory retention
+3. Cannot focus on people who arent putting in the effort
+4. codeacademy, 101, 201, 301 are mandatory if you are a new person
+5. Everyone needs to help each other out
+6. Maybe you are not communicating because you arent understanding
+7. Error communication must include
 	- Stack trace
 	- Screen capture
 	- Piece of code thats causing the issue
-h. DO NOT TRY TO LEARN CODE BY ROTE
-i. Do not collaborate to write the initial programs. Do not copy from the internet or others. You are cheating yourself.
+8. DO NOT TRY TO LEARN CODE BY ROTE
+9. Do not collaborate to write the initial programs. Do not copy from the internet or others. You are cheating yourself.
 
 # Sample programs
 
